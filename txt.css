@@ -1,0 +1,51 @@
+h1{
+   color: #ff69b4;
+}
+#header{
+    background-color: #000080;
+    padding:50px;
+    margin:0px;
+    text-align:center;
+}
+body{
+    background-color: #f0f8ff;
+    margin:0px;
+    padding:0px;
+}
+a{
+    color:white;
+    padding:15px;
+}
+#about{
+    background-color: #343691;
+    padding: 20px; 
+    margin: 20px; width: 80%; border-radius: 8px; 
+    
+}
+h2{
+  color:#8789e0;
+}
+h4{
+    color:#a0a2d9;
+}
+#member::after{
+ content:"";
+ clear:both;
+ display:table;   
+}
+#member{
+    border:3px solid black;
+    border-radius:5px;
+    margin:5px;
+    
+}
+img{
+    height:200px;
+    width:200px;
+}
+#music{
+    text-align:center;
+    background-color:pink;
+    padding:10px; margin:10px;
+    border-radius:5%;
+}
